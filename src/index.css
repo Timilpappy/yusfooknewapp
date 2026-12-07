@@ -1,0 +1,110 @@
+@import "tailwindcss";
+@custom-variant dark (&:where(.dark, .dark *));
+
+@layer base {
+  :root {
+    --background: 45 29% 97%;
+    --foreground: 235 65% 15%;
+    --card: 0 0% 100%;
+    --card-foreground: 235 65% 15%;
+    --popover: 0 0% 100%;
+    --popover-foreground: 235 65% 15%;
+    --primary: 234 42% 21%;
+    --primary-foreground: 0 0% 100%;
+    --secondary: 38 92% 50%;
+    --secondary-foreground: 235 65% 15%;
+    --muted: 80 18% 93%;
+    --muted-foreground: 220 11% 45%;
+    --accent: 40 85% 94%;
+    --accent-foreground: 234 42% 21%;
+    --destructive: 0 72% 51%;
+    --destructive-foreground: 0 0% 100%;
+    --success: 142 71% 35%;
+    --success-foreground: 0 0% 100%;
+    --warning: 38 92% 45%;
+    --warning-foreground: 235 65% 15%;
+    --info: 234 42% 35%;
+    --info-foreground: 0 0% 100%;
+    --border: 44 18% 90%;
+    --input: 220 13% 88%;
+    --ring: 234 42% 21%;
+    --chart-1: 234 42% 21%;
+    --chart-2: 38 92% 50%;
+    --chart-3: 226 52% 42%;
+    --chart-4: 142 71% 38%;
+    --chart-5: 0 72% 51%;
+    --radius: 0.625rem;
+  }
+
+  .dark {
+    --background: 235 55% 10%;
+    --foreground: 45 25% 96%;
+    --card: 235 50% 14%;
+    --card-foreground: 45 25% 96%;
+    --popover: 235 50% 14%;
+    --popover-foreground: 45 25% 96%;
+    --primary: 38 92% 52%;
+    --primary-foreground: 235 65% 14%;
+    --secondary: 234 45% 28%;
+    --secondary-foreground: 0 0% 100%;
+    --muted: 235 38% 20%;
+    --muted-foreground: 225 22% 68%;
+    --accent: 38 42% 20%;
+    --accent-foreground: 38 92% 64%;
+    --destructive: 0 63% 50%;
+    --destructive-foreground: 0 0% 100%;
+    --success: 142 71% 45%;
+    --success-foreground: 0 0% 100%;
+    --warning: 38 92% 52%;
+    --warning-foreground: 235 65% 14%;
+    --info: 225 75% 62%;
+    --info-foreground: 0 0% 100%;
+    --border: 235 35% 22%;
+    --input: 235 35% 22%;
+    --ring: 38 92% 52%;
+    --chart-1: 38 92% 54%;
+    --chart-2: 225 75% 62%;
+    --chart-3: 38 85% 45%;
+    --chart-4: 142 71% 45%;
+    --chart-5: 0 72% 51%;
+  }
+
+  * {
+    border-color: hsl(var(--border));
+  }
+
+  html {
+    font-family: 'DM Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+  }
+
+  body {
+    background-color: hsl(var(--background));
+    color: hsl(var(--foreground));
+    font-feature-settings: "rlig" 1, "calt" 1;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  h1, h2, h3, h4, .font-display {
+    font-family: 'Plus Jakarta Sans', 'DM Sans', sans-serif;
+  }
+
+  .font-mono-num {
+    font-family: 'JetBrains Mono', ui-monospace, SFMono-Regular, monospace;
+    font-variant-numeric: tabular-nums;
+  }
+
+  .tabular-nums {
+    font-variant-numeric: tabular-nums;
+  }
+}
+
+@media print {
+  aside,
+  header,
+  .no-print {
+    display: none !important;
+  }
+  main {
+    padding: 0 !important;
+  }
+}
